@@ -11,6 +11,7 @@ https://www.w3resource.com/java-exercises/basic/index.php
 
 As much as possible we'll avoid the need to install any software to work through these problems. The easiest way to do simple Java coding is to use the free site https://repl.it.  We'll walk through setting up an account and running your first program in the first class.  Later in the session I'll show how to install Java on your PC or laptop, as well as download all the TRC source code.
 
+- [[2020-11-11]]
 
 ### 2019-2020 Classes:
 
