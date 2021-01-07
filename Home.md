@@ -15,7 +15,10 @@ As much as possible we'll avoid the need to install any software to work through
 - [[2020-11-11]]
 - [[2020-11-18]]
 - [[2020-11-25]]
-- [[2020-12-02]]
+- [[2020-12-02]] (Sorry for the delay, see my repls to see what we covered on 02, 09, 16)
+- [[2020-12-09]]
+- [[2020-12-16]]
+- [[2021-01-06]]
 
 ### 2019-2020 Classes:
 
